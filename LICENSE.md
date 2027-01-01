@@ -1,6 +1,6 @@
 # Mojitama License
 
-Copyright (c) 2026 Brandon (github.com/r0073d-l053r). All rights reserved except as expressly stated below.
+Copyright (c) 2026-2027 Brandon (github.com/r0073d-l053r). All rights reserved except as expressly stated below.
 
 **In short: play it for free. Don't sell it. The code is published so you can read it, not so you can reuse it.**
 
